@@ -17,6 +17,8 @@ My threshold for a phone: ... (FMR ... FNMR ...)
 My threshold for a bank vault: ... (FMR ... FNMR ...)
  
 ## Reflection (2 sentences each)
-1. What was the most difficult step and how did you solve it?
-2. Why is identification (1:N) harder than verification (1:1)?
-3. Where could a face system like this be used, and what could go wrong (privacy, bias, wrong matches)?
+1. What was the most difficult step and how did you solve it? The most difficult step was choosing the threshold.
+    I Solved it by comparing FMR and FNMR. This helped ma balance security and convenience.
+2. Why is identification (1:N) harder than verification (1:1)? Identification is harder because it compares one face with many faces.
+    This increases the chance of wrong matches.
+3. Where could a face system like this be used, and what could go wrong (privacy, bias, wrong matches)? It can used in airports and bank. Problems include privacy , bias, and wrong matches.These issues can affect the accuracy and fairness of the system
